@@ -73,7 +73,7 @@ def parse_args(argv=None):
     if a.steps is None:
         a.steps = a.max_rounds * a.eval_every if a.method == "ga_rexu" else 1000
     for name in ("steps", "max_rounds", "utility_cal_samples", "eval_every", "batch_size", "gradient_accumulation_steps", "max_length", "top_k",
-                 "candidate_pool", "cal_samples", "affinity_samples", "ablation_samples",
+                 "candidate_pool", "cal_samples", "affinity_samples",
                  "recovery_batch_size", "log_every", "a3_samples", "max_targets", "mmlu_samples",
                  "eval_batch_size", "mmlu_batch_size"):
         if getattr(a, name) <= 0:
